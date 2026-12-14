@@ -7,7 +7,7 @@ android {
     compileSdk 36
 
     defaultConfig {
-        applicationId 'com.dev.ministudio'
+        applicationId 'com.dev.ministudio2'
         minSdk 24
         targetSdk 35
         versionCode 3
